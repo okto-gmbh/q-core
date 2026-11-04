@@ -18,6 +18,7 @@ import type { RepositoryWithEvents } from '@core/repositories/events'
 import type { Operators } from '@core/repositories/interface'
 
 export const singularTableNames: { [tableName: string]: Uncapitalize<Prisma.ModelName> } = {
+    budgetItems: 'budgetItem',
     budgets: 'budget',
     changes: 'change',
     comments: 'comment',

@@ -54,6 +54,7 @@ export type GetModelFields<Model extends ModelName> = keyof GetModelOperationArg
 >['data']
 
 export const tableNameModelMap = {
+    budgetItems: 'BudgetItem',
     budgets: 'Budget',
     changes: 'Change',
     comments: 'Comment',
