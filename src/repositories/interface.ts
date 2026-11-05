@@ -71,6 +71,8 @@ export const tableNameModelMap = {
     inboxes: 'Inbox',
     internalNumbers: 'InternalNumber',
     internetConnections: 'InternetConnection',
+    invoiceItems: 'InvoiceItem',
+    invoices: 'Invoice',
     ipAddresses: 'IpAddress',
     lists: 'List',
     locations: 'Location',

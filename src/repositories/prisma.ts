@@ -35,6 +35,8 @@ export const singularTableNames: { [tableName: string]: Uncapitalize<Prisma.Mode
     inboxes: 'inbox',
     internalNumbers: 'internalNumber',
     internetConnections: 'internetConnection',
+    invoiceItems: 'invoiceItem',
+    invoices: 'invoice',
     ipAddresses: 'ipAddress',
     lists: 'list',
     locations: 'location',
