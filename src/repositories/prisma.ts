@@ -37,6 +37,7 @@ export const singularTableNames: { [tableName: string]: Uncapitalize<Prisma.Mode
     ipAddresses: 'ipAddress',
     lists: 'list',
     locations: 'location',
+    m365Users: 'm365User',
     networks: 'network',
     numberBlocks: 'numberBlock',
     partners: 'partner',

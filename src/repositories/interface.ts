@@ -73,6 +73,7 @@ export const tableNameModelMap = {
     ipAddresses: 'IpAddress',
     lists: 'List',
     locations: 'Location',
+    m365Users: 'M365User',
     networks: 'Network',
     numberBlocks: 'NumberBlock',
     partners: 'Partner',
